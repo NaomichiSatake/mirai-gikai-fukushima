@@ -1,0 +1,20 @@
+node_modules
+
+# misc
+.DS_Store
+.vscode
+
+# sample files
+docs/fukuoka/sample/
+
+# 会議録の全文テキスト（取り込み時の作業ファイル。本文はDBに入るのでコミットしない）
+docs/fukuoka/meeting-minutes/
+
+# env files
+.env
+.env.*
+!.env.example
+!.env.production.example
+
+# local claude permissions
+.claude/settings.local.json

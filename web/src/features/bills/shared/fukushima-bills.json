@@ -1,0 +1,2630 @@
+[
+  {
+    "id": "2026-09",
+    "label": "令和8年9月定例会議",
+    "dates": "議案第88号〜第118号",
+    "note": "説明は非公式の要約です。金額や条件などは各議案の公式資料でご確認ください。",
+    "bills": [
+      {
+        "number": 88,
+        "title": "令和8年度福島市一般会計補正予算（第2号）",
+        "headline": "令和8年度福島市一般会計補正予算（第2号）",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "市の福祉・教育・道路整備など幅広い行政サービスに関する令和8年度の予算を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 89,
+        "title": "令和8年度福島市水道事業会計補正予算（第1号）",
+        "headline": "令和8年度福島市水道事業会計補正予算（第1号）",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "水道水を届けるための浄水場や水道管の維持管理に関する令和8年度の予算を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 90,
+        "title": "令和8年度福島市飯坂町財産区特別会計補正予算（第1号）",
+        "headline": "令和8年度福島市飯坂町財産区特別会計補正予算（第1号）",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "飯坂町財産区の土地などの管理に関する令和8年度の予算を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 91,
+        "title": "令和8年度福島市介護保険事業費特別会計補正予算（第1号）",
+        "headline": "令和8年度福島市介護保険事業費特別会計補正予算（第1号）",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "介護サービスの給付などに関する令和8年度の予算を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 92,
+        "title": "令和7年度福島市各会計歳入歳出決算認定の件",
+        "headline": "令和7年度福島市各会計歳入歳出決算認定",
+        "category": "決算",
+        "result": "決算認定",
+        "summary": "令和7年度に市の各会計で実際に入ったお金と使ったお金を、議会が確認して認定します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 93,
+        "title": "令和7年度福島市水道事業会計決算認定の件",
+        "headline": "令和7年度福島市水道事業会計決算認定",
+        "category": "決算",
+        "result": "決算認定",
+        "summary": "水道料金などの収入や水道事業の支出について、令和7年度の実績を議会が認定します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 94,
+        "title": "令和7年度福島市下水道事業会計決算認定及び剰余金処分の件",
+        "headline": "令和7年度福島市下水道事業会計決算認定及び剰余金処分",
+        "category": "決算",
+        "result": "決算認定・原案可決",
+        "summary": "下水道事業の令和7年度の収支を確認し、余った利益の扱いも決めます。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 95,
+        "title": "令和7年度福島市農業集落排水事業会計決算認定の件",
+        "headline": "令和7年度福島市農業集落排水事業会計決算認定",
+        "category": "決算",
+        "result": "決算認定",
+        "summary": "農村地域の生活排水を処理する事業について、令和7年度の収支実績を議会が認定します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 96,
+        "title": "福島市公告式条例の一部を改正する条例制定の件",
+        "headline": "福島市公告式条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "条例公布時の電子署名を認め、市のウェブサイトでも条例や規則を公表できるようにします。掲示場での公表も続けます。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・3ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=3"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 97,
+        "title": "福島市手数料条例及び福島市印鑑の登録及び証明に関する条例の一部を改正する条例制定の件",
+        "headline": "福島市手数料条例及び福島市印鑑の登録及び証明に関する条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "マイナンバーカードの機能を備えた特定在留カードなどでも、コンビニで証明書を受け取れるようにします。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・4ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=4"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 98,
+        "title": "福島市立学校条例の一部を改正する条例制定の件",
+        "headline": "福島市立学校条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "園児の集団規模を確保することが難しく、休園中の市立いいざか幼稚園を廃止します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・5ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=5"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 99,
+        "title": "福島市認可地縁団体印鑑の登録及び証明に関する条例の一部を改正する条例制定の件",
+        "headline": "福島市認可地縁団体印鑑の登録及び証明に関する条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "自治会などの認可地縁団体が印鑑を登録・証明する際の条例で、国の規則を参照する箇所を修正します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・6ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=6"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 100,
+        "title": "福島市児童福祉施設の設備及び運営に関する基準を定める条例等の一部を改正する条例制定の件",
+        "headline": "福島市児童福祉施設の設備及び運営に関する基準を定める条例等を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "教育・保育の現場で子どもへの性暴力を防ぐため、事業者による性犯罪歴の確認や日常の安全対策を規定します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・7ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=7"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 101,
+        "title": "福島市廃棄物の処理及び清掃に関する条例の一部を改正する条例制定の件",
+        "headline": "福島市廃棄物の処理及び清掃に関する条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "災害時の廃棄物処理を別の事業者に再委託する際の法律改正に合わせ、市の条例の表現や引用条文を直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・9ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=9"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 102,
+        "title": "福島市景観条例の一部を改正する条例制定の件",
+        "headline": "福島市景観条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "景観法の改正に合わせ、市の景観条例が参照している法律の条文を修正します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・10ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=10"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 103,
+        "title": "市道路線の認定の件",
+        "headline": "市道路線の認定",
+        "category": "道路",
+        "result": "原案可決",
+        "summary": "新たに4路線を市道に認定し、市道の総数を8,064路線から8,068路線にします。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・11ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=11"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 104,
+        "title": "工事請負契約の件（誠電社WINDYスタジアム三種公認更新工事）",
+        "headline": "工事請負契約（誠電社WINDYスタジアム三種公認更新工事）",
+        "category": "契約",
+        "result": "原案可決",
+        "summary": "誠電社WINDYスタジアムが陸上競技場の第3種公認を更新するための工事を1億7,655万円で契約します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・11ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=11"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 105,
+        "title": "工事請負契約の一部変更の件（こむこむ館屋根等改修工事（電気設備））",
+        "headline": "工事請負契約の一部変更（こむこむ館屋根等改修工事（電気設備））",
+        "category": "契約",
+        "result": "原案可決",
+        "summary": "こむこむ館の電気設備工事の工程変更などにより、工期を延ばし、契約額を1億7,487万8千円に変更します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・11ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=11"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 106,
+        "title": "財産取得の件（信夫ケ丘競技場3種公認検定備品）",
+        "headline": "市が購入するもの（信夫ケ丘競技場3種公認検定備品）",
+        "category": "財産",
+        "result": "原案可決",
+        "summary": "信夫ケ丘競技場の第3種公認の検定に必要な備品を3,960万円で更新します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・12ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=12"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 107,
+        "title": "財産取得の件（消防ポンプ自動車）",
+        "headline": "市が購入するもの（消防ポンプ自動車）",
+        "category": "財産",
+        "result": "原案可決",
+        "summary": "福島市消防団第29分団の消防ポンプ車1台を2,640万円で更新します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・12ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=12"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 108,
+        "title": "財産取得の件（水槽付き消防ポンプ自動車）",
+        "headline": "市が購入するもの（水槽付き消防ポンプ自動車）",
+        "category": "財産",
+        "result": "原案可決",
+        "summary": "福島消防署の水槽付き消防ポンプ車1台を7,689万円で更新します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・13ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=13"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 109,
+        "title": "財産取得の件（高規格救急自動車）",
+        "headline": "市が購入するもの（高規格救急自動車）",
+        "category": "財産",
+        "result": "原案可決",
+        "summary": "飯坂消防署の高規格救急車1台を4,026万円で更新します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・13ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=13"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 110,
+        "title": "財産処分の件（福島おおざそうインター工業団地）",
+        "headline": "財産処分（福島おおざそうインター工業団地）",
+        "category": "財産",
+        "result": "原案可決",
+        "summary": "市が整備した福島おおざそうインター工業団地の土地の一部を売却します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・14ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugian.pdf#page=14"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 111,
+        "title": "工事請負契約の件（岳陽中学校校舎他外壁等改修工事）",
+        "headline": "工事請負契約（岳陽中学校校舎他外壁等改修工事）",
+        "category": "契約",
+        "result": "原案可決",
+        "summary": "岳陽中学校の校舎の外壁などを改修する工事を3億7,180万円で契約します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89teisyutugiantuika.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 112,
+        "title": "完全な復興がなされるまで復興庁・復興局の存続を求める意見書",
+        "headline": "完全な復興がなされるまで復興庁・復興局の存続を求める意見書",
+        "category": "意見書",
+        "result": "原案可決",
+        "summary": "復興が完了するまで、復興庁と復興局を残すよう国に求めます。",
+        "references": [
+          {
+            "label": "議案資料（PDF）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89112gousiryou.pdf"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 113,
+        "title": "クマ被害防止における国の主体的な対応を求める意見書",
+        "headline": "クマ被害防止における国の主体的な対応を求める意見書",
+        "category": "意見書",
+        "result": "原案可決",
+        "summary": "クマによる被害を防ぐ対策に、国が主体的に取り組むよう求めます。",
+        "references": [
+          {
+            "label": "議案資料（PDF）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R89113gousiryou.pdf"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 114,
+        "title": "教育委員会委員任命の件",
+        "headline": "教育委員会委員任命",
+        "category": "人事",
+        "result": "原案同意",
+        "summary": "学校教育など市の教育方針を審議する教育委員の任命について、議会の同意を求めます。",
+        "references": [
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 115,
+        "title": "教育委員会委員任命の件",
+        "headline": "教育委員会委員任命",
+        "category": "人事",
+        "result": "原案同意",
+        "summary": "学校教育など市の教育方針を審議する教育委員の任命について、議会の同意を求めます。",
+        "references": [
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 116,
+        "title": "公平委員会委員選任の件",
+        "headline": "公平委員会委員選任",
+        "category": "人事",
+        "result": "原案同意",
+        "summary": "市職員の勤務条件に関する要求などを審査する公平委員会の委員を選ぶため、議会の同意を求めます。",
+        "references": [
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 117,
+        "title": "固定資産評価審査委員会委員選任の件",
+        "headline": "固定資産評価審査委員会委員選任",
+        "category": "人事",
+        "result": "原案同意",
+        "summary": "固定資産の評価額に対する不服を審査する委員を選ぶため、議会の同意を求めます。",
+        "references": [
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      },
+      {
+        "number": 118,
+        "title": "人権擁護委員候補者推薦の件",
+        "headline": "人権擁護委員候補者推薦",
+        "category": "人事",
+        "result": "原案同意",
+        "summary": "人権に関する相談などを担う人権擁護委員の候補者を推薦するため、議会の意見を聞きます。",
+        "references": [
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "提出議案・資料",
+        "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/12526.html"
+      },
+      {
+        "label": "議案の審議結果",
+        "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3610.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-06",
+    "label": "令和8年6月定例会議",
+    "dates": "議案第63号〜第87号",
+    "note": "説明は非公式の要約です。金額や条件などは各議案の公式資料でご確認ください。",
+    "bills": [
+      {
+        "number": 63,
+        "title": "令和8年度福島市一般会計補正予算（第1号）",
+        "headline": "令和8年度福島市一般会計補正予算（第1号）",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "市の福祉・教育・道路整備など幅広い行政サービスに関する令和8年度の予算を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 64,
+        "title": "令和8年度福島市下水道事業会計補正予算（第1号）",
+        "headline": "令和8年度福島市下水道事業会計補正予算（第1号）",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "汚水の処理や下水道の整備に関する令和8年度の予算を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 65,
+        "title": "令和8年度福島市国民健康保険事業費特別会計補正予算（第1号）",
+        "headline": "令和8年度福島市国民健康保険事業費特別会計補正予算（第1号）",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "国民健康保険の医療費の給付などに関する令和8年度の予算を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 66,
+        "title": "福島市監査委員条例及び福島市上下水道事業の設置等に関する条例の一部を改正する条例制定の件",
+        "headline": "福島市監査委員条例及び福島市上下水道事業の設置等に関する条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "地方自治法の改正に合わせ、監査委員と上下水道事業に関する市の条例で参照先の条文を直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・3ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=3"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 67,
+        "title": "福島市職員の給与に関する条例の一部を改正する条例制定の件",
+        "headline": "福島市職員の給与に関する条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "クマなど危険な野生動物の捕獲作業にあたる市職員に、特殊勤務手当を支給します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・4ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=4"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 68,
+        "title": "福島市税条例の一部を改正する条例制定の件",
+        "headline": "福島市税条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "固定資産税がかからない基準額を、家屋は20万円から30万円、償却資産は150万円から180万円に引き上げます。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・5ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=5"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 69,
+        "title": "福島復興再生特別措置法に基づく特定事業活動における固定資産税の課税免除に関する条例の一部を改正する条例制定の件",
+        "headline": "福島復興再生特別措置法に基づく特定事業活動における固定資産税の課税免除に関する条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "風評被害への対策として対象の事業者に固定資産税を免除する特例を、令和11年3月末まで3年間延長します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・6ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=6"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 70,
+        "title": "福島市地方活力向上地域における固定資産税の課税免除及び不均一課税に関する条例の一部を改正する条例制定の件",
+        "headline": "福島市地方活力向上地域における固定資産税の課税免除及び不均一課税に関する条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "本社機能の移転や拡充などに取り組む認定事業者への固定資産税の優遇措置を延長します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・7ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=7"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 71,
+        "title": "福島市民家園条例の一部を改正する条例制定の件",
+        "headline": "福島市民家園条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "民家園を地域の活性化にも活用できるよう、施設の設置目的に地域振興を加えます。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・8ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=8"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 72,
+        "title": "福島市児童福祉施設の設備及び運営に関する基準を定める条例等の一部を改正する条例制定の件",
+        "headline": "福島市児童福祉施設の設備及び運営に関する基準を定める条例等を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "多様な支援を必要とする子どもを受け入れるため、一定の条件で理学療法士などを保育士の配置人数に含められるようにします。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・10ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=10"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 73,
+        "title": "福島市家庭的保育事業等の設備及び運営に関する基準を定める条例及び福島市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例の一部を改正する条例制定の件",
+        "headline": "福島市家庭的保育事業等の設備及び運営に関する基準を定める条例及び福島市特定教育・保育施設及び特定地域型保育事業の運営に関する基準を定める条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "満3歳以上の子どもだけを受け入れる小規模保育にも、設備や運営の基準を適用します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・11ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=11"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 74,
+        "title": "福島市幼保連携型認定こども園の学級の編制、職員、設備及び運営に関する基準を定める条例及び福島市幼保連携型認定こども園以外の認定こども園の認定の要件を定める条例の一部を改正する条例制定の件",
+        "headline": "福島市幼保連携型認定こども園の学級の編制、職員、設備及び運営に関する基準を定める条例及び福島市幼保連携型認定こども園以外の認定こども園の認定の要件を定める条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "認定こども園に、若手職員の支援や園内外の調整を担う主務保育教諭などを置けるようにします。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・12ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=12"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 75,
+        "title": "福島市国民健康保険税条例の一部を改正する条例制定の件",
+        "headline": "福島市国民健康保険税条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "県内の保険税水準を令和11年度に統一する方針などを踏まえ、国民健康保険税の税率を調整します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・13ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=13"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 76,
+        "title": "福島市介護保険条例の一部を改正する条例制定の件",
+        "headline": "福島市介護保険条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "税制改正で介護保険料が上がる住民税非課税の人を対象に、特例で負担を軽くします。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・14ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=14"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 77,
+        "title": "東日本大震災による被災者に対する国民健康保険税の減免に関する条例の一部を改正する条例制定の件",
+        "headline": "東日本大震災による被災者に対する国民健康保険税の減免に関する条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "東日本大震災の旧避難指示区域などの対象者について、国民健康保険税を軽減・免除する期間を延長します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・15ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=15"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 78,
+        "title": "東日本大震災による被災者に対する介護保険料の減免に関する条例の一部を改正する条例制定の件",
+        "headline": "東日本大震災による被災者に対する介護保険料の減免に関する条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "東日本大震災の被災者に対する介護保険料の軽減・免除の期間を延長します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・15ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=15"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 79,
+        "title": "専決処分承認の件（令和7年度福島市一般会計補正予算）",
+        "headline": "令和7年度の一般会計補正を事後承認",
+        "category": "予算",
+        "result": "専決承認",
+        "summary": "市長が急ぎ決定した令和7年度の一般会計補正予算（専決第11号）を議会が事後に承認する手続きです。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・16ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=16"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 80,
+        "title": "専決処分承認の件（福島市税条例の一部を改正する条例制定の件）",
+        "headline": "市税条例の改正を事後承認",
+        "category": "条例",
+        "result": "専決承認",
+        "summary": "市長が急ぎ決定した市税条例の改正（専決第12号）を議会が事後に承認する手続きです。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・16ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R86teisyutugian.pdf#page=16"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 81,
+        "title": "農業委員会委員任命の件",
+        "headline": "農業委員会委員任命",
+        "category": "人事",
+        "result": "原案同意",
+        "summary": "農地の利用などについて審議する農業委員会の委員を任命するため、議会の同意を求めます。",
+        "references": [
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 82,
+        "title": "固定資産評価審査委員会委員選任の件",
+        "headline": "固定資産評価審査委員会委員選任",
+        "category": "人事",
+        "result": "原案同意",
+        "summary": "固定資産の評価額に対する不服を審査する委員を選ぶため、議会の同意を求めます。",
+        "references": [
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 83,
+        "title": "財産区管理委員選任の件（青木財産区）",
+        "headline": "財産区管理委員選任（青木財産区）",
+        "category": "人事",
+        "result": "原案同意",
+        "summary": "青木財産区が保有する財産の管理に関わる委員の選任について、議会の同意を求めます。",
+        "references": [
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 84,
+        "title": "専決事項指定の件の一部を改正することについて",
+        "headline": "専決事項指定の一部を改正することについて",
+        "category": "その他",
+        "result": "原案可決",
+        "summary": "議会の議決をその都度経ずに、市長が決められる事項の規定を改めます。",
+        "references": [
+          {
+            "label": "議案資料（PDF）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R8684.pdf"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 85,
+        "title": "防災庁の防災局及び防災大学校（仮称）の福島市への設置を求める意見書",
+        "headline": "防災庁の防災局及び防災大学校（仮称）の福島市への設置を求める意見書",
+        "category": "意見書",
+        "result": "原案可決",
+        "summary": "防災庁の防災局と防災大学校（仮称）を福島市に設置するよう国に求めます。",
+        "references": [
+          {
+            "label": "議案資料（PDF）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R8685.pdf"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 86,
+        "title": "地方財政の充実・強化を求める意見書",
+        "headline": "地方財政の充実・強化を求める意見書",
+        "category": "意見書",
+        "result": "原案可決",
+        "summary": "自治体が地域の行政サービスを支えられるよう、地方財政の充実と強化を要望します。",
+        "references": [
+          {
+            "label": "議案資料（PDF）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R8686.pdf"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      },
+      {
+        "number": 87,
+        "title": "「被災児童生徒就学支援等事業」の継続と被災児童生徒の十分な就学支援を求める意見書",
+        "headline": "「被災児童生徒就学支援等事業」の継続と被災児童生徒の十分な就学支援を求める意見書",
+        "category": "意見書",
+        "result": "原案可決",
+        "summary": "災害にあった子どもが学校に通い続けられるよう、就学支援事業の継続と十分な支援を求めます。",
+        "references": [
+          {
+            "label": "議案資料（PDF）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/R8687.pdf"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "提出議案・資料",
+        "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3609.html"
+      },
+      {
+        "label": "議案の審議結果",
+        "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/18582.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-03",
+    "label": "令和8年3月定例会議",
+    "dates": "議案第5号〜第62号",
+    "note": "説明は非公式の要約です。金額や条件などは各議案の公式資料でご確認ください。",
+    "bills": [
+      {
+        "number": 5,
+        "title": "令和8年度福島市一般会計予算",
+        "headline": "令和8年度福島市一般会計予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "市の福祉・教育・道路整備など幅広い行政サービスに関わる、令和8年度の収入と支出の計画です。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 6,
+        "title": "令和8年度福島市水道事業会計予算",
+        "headline": "令和8年度福島市水道事業会計予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "水道水を届けるための浄水場や水道管の維持管理に関わる、令和8年度の収入と支出の計画です。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 7,
+        "title": "令和8年度福島市下水道事業会計予算",
+        "headline": "令和8年度福島市下水道事業会計予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "汚水の処理や下水道の整備に関わる、令和8年度の収入と支出の計画です。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 8,
+        "title": "令和8年度福島市農業集落排水事業会計予算",
+        "headline": "令和8年度福島市農業集落排水事業会計予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "農村地域の生活排水の処理に関わる、令和8年度の収入と支出の計画です。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 9,
+        "title": "令和8年度福島市国民健康保険事業費特別会計予算",
+        "headline": "令和8年度福島市国民健康保険事業費特別会計予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "国民健康保険の医療費の給付などに関わる、令和8年度の収入と支出の計画です。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 10,
+        "title": "令和8年度福島市飯坂町財産区特別会計予算",
+        "headline": "令和8年度福島市飯坂町財産区特別会計予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "飯坂町財産区の土地などの管理に関わる、令和8年度の収入と支出の計画です。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 11,
+        "title": "令和8年度福島市公設地方卸売市場事業費特別会計予算",
+        "headline": "令和8年度福島市公設地方卸売市場事業費特別会計予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "生鮮食品などを扱う公設地方卸売市場の運営に関わる、令和8年度の収入と支出の計画です。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 12,
+        "title": "令和8年度福島市土地区画整理事業費特別会計予算",
+        "headline": "令和8年度福島市土地区画整理事業費特別会計予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "土地の区画や道路を整える事業に関わる、令和8年度の収入と支出の計画です。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・3ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=3"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 13,
+        "title": "令和8年度福島市介護保険事業費特別会計予算",
+        "headline": "令和8年度福島市介護保険事業費特別会計予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "介護サービスの給付などに関わる、令和8年度の収入と支出の計画です。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・3ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=3"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 14,
+        "title": "令和8年度福島市後期高齢者医療事業費特別会計予算",
+        "headline": "令和8年度福島市後期高齢者医療事業費特別会計予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "後期高齢者の医療制度の運営に関わる、令和8年度の収入と支出の計画です。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・3ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=3"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 15,
+        "title": "令和8年度福島市青木財産区特別会計予算",
+        "headline": "令和8年度福島市青木財産区特別会計予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "青木財産区の財産管理に関わる、令和8年度の収入と支出の計画です。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・3ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=3"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 16,
+        "title": "令和8年度福島市工業団地整備事業費特別会計予算",
+        "headline": "令和8年度福島市工業団地整備事業費特別会計予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "企業の立地に向けた工業団地の整備に関わる、令和8年度の収入と支出の計画です。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・3ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=3"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 17,
+        "title": "令和8年度福島市母子父子寡婦福祉資金貸付事業費特別会計予算",
+        "headline": "令和8年度福島市母子父子寡婦福祉資金貸付事業費特別会計予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "ひとり親家庭や寡婦への福祉資金の貸し付けに関わる、令和8年度の収入と支出の計画です。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・3ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=3"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 18,
+        "title": "令和7年度福島市一般会計補正予算（第8号）",
+        "headline": "令和7年度福島市一般会計補正予算（第8号）",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "市の福祉・教育・道路整備など幅広い行政サービスに関する令和7年度の予算を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・4ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=4"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 19,
+        "title": "令和7年度福島市一般会計補正予算(第9号)",
+        "headline": "令和7年度福島市一般会計補正予算(第9号)",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "市の福祉・教育・道路整備など幅広い行政サービスに関する令和7年度の予算を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・4ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=4"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 20,
+        "title": "令和7年度福島市水道事業会計補正予算",
+        "headline": "令和7年度福島市水道事業会計補正予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "水道水を届けるための浄水場や水道管の維持管理に関する令和7年度の予算を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・4ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=4"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 21,
+        "title": "令和7年度福島市下水道事業会計補正予算",
+        "headline": "令和7年度福島市下水道事業会計補正予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "汚水の処理や下水道の整備に関する令和7年度の予算を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・4ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=4"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 22,
+        "title": "令和7年度福島市国民健康保険事業費特別会計補正予算",
+        "headline": "令和7年度福島市国民健康保険事業費特別会計補正予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "国民健康保険の医療費の給付などに関する令和7年度の予算を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・4ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=4"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 23,
+        "title": "令和7年度福島市土地区画整理事業費特別会計補正予算",
+        "headline": "令和7年度福島市土地区画整理事業費特別会計補正予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "土地の区画や道路を整える事業に関する令和7年度の予算を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・4ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=4"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 24,
+        "title": "令和7年度福島市介護保険事業費特別会計補正予算",
+        "headline": "令和7年度福島市介護保険事業費特別会計補正予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "介護サービスの給付などに関する令和7年度の予算を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・5ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=5"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 25,
+        "title": "令和7年度福島市後期高齢者医療事業費特別会計補正予算",
+        "headline": "令和7年度福島市後期高齢者医療事業費特別会計補正予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "後期高齢者の医療制度の運営に関する令和7年度の予算を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・5ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=5"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 26,
+        "title": "令和7年度福島市工業団地整備事業費特別会計補正予算",
+        "headline": "令和7年度福島市工業団地整備事業費特別会計補正予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "企業の立地に向けた工業団地の整備に関する令和7年度の予算を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・5ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=5"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 27,
+        "title": "福島市行政手続条例の一部を改正する条例制定の件",
+        "headline": "福島市行政手続条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "市が不利益な処分をする前に意見を聞く手続きで、相手に直接通知できない場合の公示をデジタル化します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・6ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=6"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 28,
+        "title": "福島市手数料条例の一部を改正する条例制定の件",
+        "headline": "福島市手数料条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "取り壊しなどが必要と認定されたマンションの特例許可を申請する際の手数料を新設します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・7ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=7"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 29,
+        "title": "福島市立学校条例の一部を改正する条例制定の件",
+        "headline": "福島市立学校条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "渡利幼稚園、渡利保育所、東浜保育所を令和10年4月に私立認定こども園へ移行する計画に合わせ、市の条例を改めます。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・9ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=9"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 30,
+        "title": "福島市学校施設整備基金条例制定の件",
+        "headline": "福島市学校施設整備基金条例を定める",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "学校施設の売却などで国に返す必要がある補助金に相当する額を、市の学校施設整備に活用するための基金を設けます。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・10ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=10"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 31,
+        "title": "福島市農村地域生活改善施設条例の一部を改正する条例制定の件",
+        "headline": "福島市農村地域生活改善施設条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "老朽化が進み、利用が減っている水原生活改善センターを廃止します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・11ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=11"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 32,
+        "title": "福島市特定乳児等通園支援事業の運営に関する基準を定める条例制定の件",
+        "headline": "福島市特定乳児等通園支援事業の運営に関する基準を定める条例を定める",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "保護者の就労状況を問わず利用できる「こども誰でも通園制度」の事業者が守る運営ルールを定めます。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・12ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=12"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 33,
+        "title": "福島市乳児等通園支援事業の設備及び運営に関する基準を定める条例の一部を改正する条例制定の件",
+        "headline": "福島市乳児等通園支援事業の設備及び運営に関する基準を定める条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "こども誰でも通園制度の給付開始に合わせ、受け入れ施設の設備や運営に関する市の基準を改めます。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・13ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=13"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 34,
+        "title": "福島市児童福祉施設の設備及び運営に関する基準を定める条例の一部を改正する条例制定の件",
+        "headline": "福島市児童福祉施設の設備及び運営に関する基準を定める条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "母子生活支援施設で働く職員の専門性を確保するため、必要な資格の条件を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・14ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=14"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 35,
+        "title": "福島市介護医療院の人員、施設及び設備並びに運営に関する基準を定める条例の一部を改正する条例制定の件",
+        "headline": "福島市介護医療院の人員、施設及び設備並びに運営に関する基準を定める条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "国の介護医療院に関する基準改正に合わせ、市の条例が参照する条文を修正します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・15ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=15"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 36,
+        "title": "福島市国民健康保険税条例の一部を改正する条例制定の件",
+        "headline": "福島市国民健康保険税条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "国民健康保険税に、子育て世帯を支える「子ども・子育て支援金」の負担額を計算する規定を設けます。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・16ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=16"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 37,
+        "title": "福島市客引き行為等の防止に関する条例の一部を改正する条例制定の件",
+        "headline": "福島市客引き行為等の防止に関する条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "福島駅周辺の繁華街で、居酒屋やカラオケ店などによる迷惑な客引きへの規制を強めます。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・17ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=17"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 38,
+        "title": "県北都市計画事業福島北土地区画整理事業施行規程を廃止する条例制定の件",
+        "headline": "県北都市計画事業福島北土地区画整理事業施行規程を廃止する条例を定める",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "福島北地区の土地区画整理事業に関する市の実施規程を廃止します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・18ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=18"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 39,
+        "title": "福島市都市公園条例の一部を改正する条例制定の件",
+        "headline": "福島市都市公園条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "県による河川敷の使用許可が終了するため、長老橋運動公園を廃止します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・18ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=18"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 40,
+        "title": "福島市道路占用料徴収条例の一部を改正する条例制定の件",
+        "headline": "福島市道路占用料徴収条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "道路に電柱や看板などを設置する際の料金を見直します。第1種電柱は年額が1本570円から670円になります。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・19ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=19"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 41,
+        "title": "福島市沿道区域指定の基準及び届出対象区域に関する条例制定の件",
+        "headline": "福島市沿道区域指定の基準及び届出対象区域に関する条例を定める",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "災害時に緊急輸送道路をふさぐ危険がある沿道の工作物について、届け出が必要な区域を指定する基準を定めます。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・20ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=20"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 42,
+        "title": "福島市火災予防条例の一部を改正する条例制定の件",
+        "headline": "福島市火災予防条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "簡易サウナの設置基準を設け、地震の際に電気が原因で起こる火災への対策を進めます。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・21ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=21"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 43,
+        "title": "福島市総合計画まちづくり基本ビジョンの計画期間の変更の件",
+        "headline": "福島市総合計画まちづくり基本ビジョンの計画期間の変更",
+        "category": "その他",
+        "result": "原案可決",
+        "summary": "次の総合計画に向けた検証と議論の時間を確保するため、現在のまちづくり基本ビジョンを1年延長します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・22ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=22"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 44,
+        "title": "事業契約の一部変更の件",
+        "headline": "事業契約の一部変更",
+        "category": "契約",
+        "result": "原案可決",
+        "summary": "物価の変動を受け、新学校給食センターの維持管理や運営にかかる契約費用を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・22ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=22"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 45,
+        "title": "市道路線の認定及び廃止の件",
+        "headline": "市道路線の認定及び廃止",
+        "category": "道路",
+        "result": "原案可決",
+        "summary": "新たに27路線を市道に認定し、8路線を市道から外します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・23ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=23"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 46,
+        "title": "包括外部監査契約の件",
+        "headline": "包括外部監査契約",
+        "category": "契約",
+        "result": "原案可決",
+        "summary": "市の財務などを外部の専門家が点検するため、令和8年度の監査契約を結びます。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・23ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=23"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 47,
+        "title": "工事請負契約の件(こむこむ館屋根等改修工事(電気設備))",
+        "headline": "工事請負契約(こむこむ館屋根等改修工事(電気設備))",
+        "category": "契約",
+        "result": "原案可決",
+        "summary": "こむこむ館の屋根改修に合わせ、照明の新設とLED化のための工事契約を結びます。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・24ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=24"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 48,
+        "title": "工事請負契約の件(消防本部・福島消防署整備事業 建築工事)",
+        "headline": "工事請負契約(消防本部・福島消防署整備事業 建築工事)",
+        "category": "契約",
+        "result": "原案可決",
+        "summary": "消防本部と福島消防署の建物を整備する工事を37億2,900万円で契約します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・24ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=24"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 49,
+        "title": "工事請負契約の件(消防本部・福島消防署整備事業 電気設備工事)",
+        "headline": "工事請負契約(消防本部・福島消防署整備事業 電気設備工事)",
+        "category": "契約",
+        "result": "原案可決",
+        "summary": "消防本部と福島消防署の電気設備工事を7億7,000万円で契約します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・25ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=25"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 50,
+        "title": "工事請負契約の件(消防本部・福島消防署整備事業 機械設備工事)",
+        "headline": "工事請負契約(消防本部・福島消防署整備事業 機械設備工事)",
+        "category": "契約",
+        "result": "原案可決",
+        "summary": "消防本部と福島消防署の機械設備工事を5億3,350万円で契約します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・25ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=25"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 51,
+        "title": "工事請負契約の一部変更の件",
+        "headline": "工事請負契約の一部変更",
+        "category": "契約",
+        "result": "原案可決",
+        "summary": "物価上昇と工事内容の変更を受け、あぶくまクリーンセンター焼却工場の建設契約を見直します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・26ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=26"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 52,
+        "title": "財産処分の件",
+        "headline": "財産処分",
+        "category": "財産",
+        "result": "原案可決",
+        "summary": "旧青木小学校の土地、校舎、体育館を事業用施設として活用できるように売却します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・26ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=26"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 53,
+        "title": "財産の無償譲渡の件(飯坂町茂庭地区、立子山地区、大波地区ブロードバンド設備)",
+        "headline": "財産の無償譲渡(飯坂町茂庭地区、立子山地区、大波地区ブロードバンド設備)",
+        "category": "財産",
+        "result": "原案可決",
+        "summary": "飯坂町茂庭、立子山、大波の各地区で、市が整備した通信設備を無償で譲り、安定した通信サービスの提供を目指します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・27ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=27"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 54,
+        "title": "財産の無償譲渡の件(渡利幼稚園園舎)",
+        "headline": "財産の無償譲渡(渡利幼稚園園舎)",
+        "category": "財産",
+        "result": "原案可決",
+        "summary": "私立認定こども園への移行に向けて、市が所有する渡利幼稚園の建物を無償で譲ります。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・27ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu.pdf#page=27"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 55,
+        "title": "副市長選任の件",
+        "headline": "副市長選任",
+        "category": "人事",
+        "result": "原案同意",
+        "summary": "市長を補佐する副市長の人選について、市議会の同意を求めます。",
+        "references": [
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 56,
+        "title": "人権擁護委員候補者推薦の件",
+        "headline": "人権擁護委員候補者推薦",
+        "category": "人事",
+        "result": "原案同意",
+        "summary": "人権に関する相談などを担う人権擁護委員の候補者を推薦するため、議会の意見を聞きます。",
+        "references": [
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 57,
+        "title": "福島市議会の個人情報の保護に関する条例の一部を改正する条例制定の件",
+        "headline": "福島市議会の個人情報の保護に関する条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "上下水道局の全事業が公営企業になることに合わせ、市議会の個人情報保護条例を改めます。",
+        "references": [
+          {
+            "label": "議案資料（PDF）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/080357gougian.pdf"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 58,
+        "title": "福島市議会委員会条例の一部を改正する条例制定の件",
+        "headline": "福島市議会委員会条例を一部改正する",
+        "category": "条例",
+        "result": "原案可決",
+        "summary": "上下水道局の全事業が公営企業になることに合わせ、議会の委員会に関する規定を修正します。",
+        "references": [
+          {
+            "label": "議案資料（PDF）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/080358gougian.pdf"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 59,
+        "title": "将来にわたり持続可能な農業の確立を求める意見書",
+        "headline": "将来にわたり持続可能な農業の確立を求める意見書",
+        "category": "意見書",
+        "result": "原案可決",
+        "summary": "将来も農業を続けられる環境を整えるよう、市議会として関係機関に求めます。",
+        "references": [
+          {
+            "label": "議案資料（PDF）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/080359gougian.pdf"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 60,
+        "title": "保育所等に対する社会福祉施設職員等退職手当共済制度の公費助成の継続を求める意見書",
+        "headline": "保育所等に対する社会福祉施設職員等退職手当共済制度の公費助成の継続を求める意見書",
+        "category": "意見書",
+        "result": "原案可決",
+        "summary": "保育所などで働く人の退職金を支える共済制度に、公費による助成を続けるよう求めます。",
+        "references": [
+          {
+            "label": "議案資料（PDF）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/080360gougian.pdf"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 61,
+        "title": "福島県最低賃金の引き上げと早期発効を求める意見書",
+        "headline": "福島県最低賃金の引き上げと早期発効を求める意見書",
+        "category": "意見書",
+        "result": "原案可決",
+        "summary": "福島県内の最低賃金を引き上げ、新しい金額を早く適用するよう求めます。",
+        "references": [
+          {
+            "label": "議案資料（PDF）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/080361gougian.pdf"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      },
+      {
+        "number": 62,
+        "title": "訴えの提起の件",
+        "headline": "市が裁判を起こす",
+        "category": "その他",
+        "result": "原案可決",
+        "summary": "市に損害賠償を求めた側が控訴したため、市も一審判決の変更を求める手続きを取ります。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・2ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/0803sityouteisyutu2.pdf#page=2"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "提出議案・資料",
+        "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/3750.html"
+      },
+      {
+        "label": "議案の審議結果",
+        "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/3751.html"
+      }
+    ]
+  },
+  {
+    "id": "2026-02",
+    "label": "令和8年2月3日緊急会議",
+    "dates": "議案第1号〜第4号",
+    "note": "説明は非公式の要約です。金額や条件などは各議案の公式資料でご確認ください。",
+    "bills": [
+      {
+        "number": 1,
+        "title": "令和7年度福島市一般会計補正予算",
+        "headline": "令和7年度福島市一般会計補正予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "物価高対策の生活支援特別給付金などに、一般会計で25億1,845万円を追加します。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・5ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/080203gian.pdf#page=5"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/17199.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/16992.html"
+          }
+        ]
+      },
+      {
+        "number": 2,
+        "title": "令和7年度福島市水道事業会計補正予算",
+        "headline": "令和7年度福島市水道事業会計補正予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "老朽化した水道管の更新や地震対策など、5億7,681万8千円分の事業を前倒しします。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・11ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/080203gian.pdf#page=11"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/17199.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/16992.html"
+          }
+        ]
+      },
+      {
+        "number": 3,
+        "title": "令和7年度福島市下水道事業会計補正予算",
+        "headline": "令和7年度福島市下水道事業会計補正予算",
+        "category": "予算",
+        "result": "原案可決",
+        "summary": "浸水被害を減らす対策や下水道施設の維持管理など、1億1,700万円分の事業を前倒しします。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・11ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/080203gian.pdf#page=11"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/17199.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/16992.html"
+          }
+        ]
+      },
+      {
+        "number": 4,
+        "title": "専決処分承認の件",
+        "headline": "一般会計の第6号補正を事後承認",
+        "category": "その他",
+        "result": "専決承認",
+        "summary": "市長が急ぎ決定した令和7年度の一般会計補正予算第6号について、議会に事後承認を求めます。",
+        "references": [
+          {
+            "label": "提出議案資料（PDF・3ページ）",
+            "url": "https://www.city.fukushima.fukushima.jp/material/files/group/72/080203gian.pdf#page=3"
+          },
+          {
+            "label": "提出議案・資料",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/17199.html"
+          },
+          {
+            "label": "議案の審議結果",
+            "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/16992.html"
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "label": "提出議案・資料",
+        "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/1/17199.html"
+      },
+      {
+        "label": "議案の審議結果",
+        "url": "https://www.city.fukushima.fukushima.jp/gikai/gian/2/16992.html"
+      }
+    ]
+  }
+]
